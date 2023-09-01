@@ -32,6 +32,7 @@ var Handlebars = require('handlebars');
 var version = require('./package.json').version;
 var Twitter = require('twitter');
 var basicAuth = require('basic-auth');
+var path = require('path');
 var twitterClient = new Twitter({
 	consumer_key: process.env.TWITTER_CONSUMER_KEY,
 	consumer_secret: process.env.TWITTER_CONSUMER_SECRET,
@@ -248,6 +249,9 @@ function generateHtmlAndMetadataForFile(file) {
     return fetchFromCache(file);
 }
 
+function normalizeFilePath(filePath) {
+	return filePath.replaceAll(path.sep, '/');
+}
 // Gets all the posts, grouped by day and sorted descending.
 // Completion handler gets called with an array of objects.
 // Array
@@ -270,8 +274,13 @@ function allPostsSortedAndGrouped(completion) {
         completion(allPostsSortedGrouped);
     } else {
         qfs.listTree(postsRoot, function (name, stat) {
+			name = normalizeFilePath(name);
             return postRegex.test(name);
         }).then(function (files) {
+			files = files.map(function(file) {
+				return normalizeFilePath(file);
+			});
+			
             // Lump the posts together by day
             var groupedFiles = _.groupBy(files, function (file) {
                 var parts = file.split('/');
@@ -316,7 +325,9 @@ function allPostsSortedAndGrouped(completion) {
 
             allPostsSortedGrouped = retVal;
             completion(retVal);
-        });
+        }).catch(function(err) {
+			console.log(err);
+		});
     }
 }
 
