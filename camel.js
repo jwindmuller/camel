@@ -485,6 +485,27 @@ function send404(response, file) {
     response.status(404).send(generateHtmlForFile('posts/404.md'));
 }
 
+function sendStaticFile(file, response) {
+	if (file.endsWith('.md')) {
+		return false;
+	}
+
+	var stat = null;
+	try {
+		stat = fs.statSync(`${file}.md`);
+	} catch(e) {
+		// nothing
+	}
+	
+	if (stat !== null) {
+		return false;
+	}
+
+
+	response.sendFile(file, {root:__dirname});
+	return true;
+}
+
 function loadAndSendMarkdownFile(file, response) {
 	if (file.endsWith('.md')) {
         // Send the source file as requested.
@@ -860,6 +881,10 @@ app.get('/:year/:month/:day', function (request, response) {
 // Get a blog post, such as /2014/3/17/birthday
 app.get('/:year/:month/:day/:slug', function (request, response) {
     var file = postsRoot + request.params.year + '/' + request.params.month + '/' + request.params.day + '/' + request.params.slug;
+	
+	if (sendStaticFile(file, response)) {
+		return;
+	};
 
     loadAndSendMarkdownFile(file, response);
 });
