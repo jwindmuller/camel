@@ -1,0 +1,13 @@
+{
+  "name": "less",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "bootstrap": "~3.3.4",
+    "less": "^4.2.0"
+  },
+  "scripts": {
+    "css": "lessc ./less/index.less ../public/css/style.css"
+  }
+}
