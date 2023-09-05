@@ -13,6 +13,6 @@ My personal faves are:
 *   Build and Analyze
 *   Hypercritical
 *   The Talk Show
-*   Te Big Web Show
+*   The Big Web Show
 
 I listen to almost all the shows though.

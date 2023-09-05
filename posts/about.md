@@ -10,7 +10,7 @@ I'm a software developer hailing from Venezuela. I studied Software Engineering 
 
 In 2002 I knew I liked programming and it turned into love as I learned more. During those years I met my best friends including my wife, I started a web development company where we built many client sites and did my favorite thing ever: learning new things. 
 
-During those years, I also experienced the ugliness of a State that made retaliation and revenge their agenda. I was blessed to be born into a middle class family that worked for the state's oil, but after being [fired in 2002][pdvsa-strike] and stripped from their retirement savings we moved to Canada.
+During those years, I also experienced the ugliness of a State that made retaliation and revenge their agenda. I was blessed to be born into a middle class family that worked for the state's oil company, but after being [fired in 2002][pdvsa-strike] and stripped from their retirement savings we moved to Canada.
 
 [pdvsa-strike]: http://en.wikipedia.org/wiki/Venezuelan_general_strike_of_2002%E2%80%9303#Aftermath
 
