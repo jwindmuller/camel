@@ -7251,20 +7251,26 @@ footer#end p a {
 }
 .permalink {
   font-size: 0.8em;
+  display: flex;
   margin-top: 3px;
 }
 .permalink span {
   font-weight: bold;
   text-shadow: #ffffff 1px 1px 0;
 }
+.permalink a {
+  display: flex;
+  padding-right: 10px;
+  -webkit-transition: all 1s;
+  -o-transition: all 1s;
+  transition: all 1s;
+  border-radius: 12px;
+}
 .permalink a:before {
   line-height: 1.1em;
-  display: inline-block;
-  overflow: hidden;
   max-width: 20px;
-  height: 20px;
-  margin: 0 5px;
-  padding: 0 3px;
+  margin: 0 5px 0 0;
+  padding: 3px;
   content: "◉ permalink:";
   vertical-align: sub;
   background: rgba(0, 0, 0, 0);
@@ -7275,11 +7281,19 @@ footer#end p a {
   -webkit-transition: all 0.8s;
   -o-transition: all 0.8s;
   transition: all 0.8s;
+  align-self: flex-end;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.permalink a:hover {
+  background: #00363b;
+  margin-left: 6px;
+  color: #fff;
 }
 .permalink a:hover:before {
   max-width: 300px;
-  padding: 0 9px 0 3px;
-  background: rgba(0, 0, 0, 0.2);
+  padding: 3px 6px;
+  background: rgba(255, 255, 255, 0.2);
 }
 hr,
 hr:before,
@@ -7558,6 +7572,12 @@ hr.daybreak:after {
 .Header--container a {
   text-decoration: none;
   margin-right: 6px;
+  -webkit-transition: font-size 0.2s;
+  -o-transition: font-size 0.2s;
+  transition: font-size 0.2s;
+}
+.Header--container a:hover {
+  font-size: 2.1rem;
 }
 .Header--container img {
   width: 25px;
@@ -7571,6 +7591,14 @@ hr.daybreak:after {
   font-size: 2rem;
   text-align: right;
   margin: 20px 0;
+}
+.Header--menu a {
+  -webkit-transition: font-size 0.2s;
+  -o-transition: font-size 0.2s;
+  transition: font-size 0.2s;
+}
+.Header--menu a:hover {
+  font-size: 2.1rem;
 }
 @media (max-width: 992px) {
   .Header--container {

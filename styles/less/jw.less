@@ -507,6 +507,7 @@ footer#end p a {
 }
 .permalink {
     font-size: 0.8em;
+    display: flex;
 
     margin-top: 3px;
     span {
@@ -515,16 +516,16 @@ footer#end p a {
         text-shadow: rgba(255, 255, 255, 1) 1px 1px 0;
     }
     a {
+        display: flex;
+        padding-right:10px;
+        .transition(all 1s);
+        border-radius: 12px;
         &:before {
             line-height: 1.1em;
-
-            display: inline-block;
-            overflow: hidden;
-
             max-width: 20px;
-            height: 20px;
-            margin: 0 5px;
-            padding: 0 3px;
+            
+            margin: 0 5px 0 0;
+            padding: 3px;
 
             content: "◉ permalink:";
             vertical-align: sub;
@@ -534,12 +535,21 @@ footer#end p a {
             .border-top-radius(12px);
             .border-bottom-radius(12px);
             .transition(all 0.8s);
+            align-self: flex-end;
+            white-space: nowrap;
+            overflow: hidden;
         }
-        &:hover:before {
-            max-width: 300px;
-            padding: 0 9px 0 3px;
-
-            background: rgba(0, 0, 0, 0.2);
+        &:hover {
+            background: #00363b;
+            
+            margin-left: 6px;
+            color: #fff;
+            &:before {
+                max-width: 300px;
+            
+                padding: 3px 6px;
+                background: rgba(255, 255, 255, 0.2);
+            }
         }
     }
 }
@@ -870,6 +880,12 @@ hr.daybreak:after {
     text-align: right;
 
     margin: 20px 0;
+    a {
+        .transition(font-size .2s);
+        &:hover {
+            font-size: 2.1rem;
+        }
+    }
 }
 @media (min-width: @screen-md) {
 }
