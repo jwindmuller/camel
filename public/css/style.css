@@ -6921,7 +6921,7 @@ table {
 body {
   font-family: 'fira-sans-2', sans;
   width: 100%;
-  background: #e7e2d6 url('../img/bg.png') repeat fixed 0 0;
+  background: #e7e2d6 url('../img/background.png') repeat fixed 0 0;
 }
 section,
 article,
@@ -7112,7 +7112,7 @@ h1 a {
   color: #002a2d;
 }
 h1 a img.logo {
-  width: 225px;
+  width: 250px;
   margin: 0 0 -7px -5px;
 }
 h1 {
@@ -7437,7 +7437,7 @@ hr.daybreak:after {
   #top .sidebar {
     position: static;
     margin: 0;
-    padding: 25px 0 0 0;
+    padding: 30px 0 0 0;
   }
   #top .sidebar div.social {
     margin: 10px 35px 0 0;
@@ -7557,15 +7557,20 @@ hr.daybreak:after {
 }
 .Header--container a {
   text-decoration: none;
+  margin-right: 6px;
+}
+.Header--container img {
+  width: 25px;
 }
 .Header--social {
-  width: 215px;
-  margin: 10px 0 0 0;
-  text-align: right;
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: flex-end;
 }
 .Header--menu {
   font-size: 2rem;
   text-align: right;
+  margin: 20px 0;
 }
 @media (max-width: 992px) {
   .Header--container {
@@ -7585,7 +7590,8 @@ hr.daybreak:after {
   }
   .Header--menu {
     position: absolute;
-    top: 15px;
+    top: 5px;
+    border-bottom: #bdbdbd 1px solid;
     width: 100%;
     margin: 0;
     padding: 0;
