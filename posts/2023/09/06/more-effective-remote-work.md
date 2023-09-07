@@ -1,6 +1,6 @@
 @@ Title=More Effective Remote Working
 @@ Date=2023-09-06
-@@ Link=https://hachyderm.io/@mweagle/111018664130371998
+@@ Link=https://mikemcquaid.com/more-effective-remote-working/
 
 Mike McQuaid sharing some really simple (except, maybe the last one) 
 tips on working remotely:
