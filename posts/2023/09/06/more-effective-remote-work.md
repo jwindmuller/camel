@@ -32,7 +32,7 @@ how it’s phrased:
 > “Hey, about the meeting yesterday, can I grab your thoughts on the 
 > migration when you have a minute?”
 
-This is gold, the second message makes it clearer that taking time to 
+This is [gold][1], the second message makes it clearer that taking time to 
 think on a response is ok and expected. Without going into the level of 
 dread that a message like “Have you got a minute?” from a boss 
 generates.
@@ -47,3 +47,5 @@ First word that comes to mind is “budget” and it makes me want to cry
 😭 
 
 Thanks for the tips Mike!
+
+[1]: https://www.youtube.com/watch?v=j0qm0KUPeD8
