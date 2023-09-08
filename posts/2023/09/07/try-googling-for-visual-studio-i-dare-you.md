@@ -1,5 +1,5 @@
 @@ Title=Two Hard Things
-@@ Date=2023-09-06
+@@ Date=2023-09-07
 
 A classic [via Martin Fowler][1]: 
 
