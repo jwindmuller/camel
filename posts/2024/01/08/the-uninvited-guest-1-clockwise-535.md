@@ -11,7 +11,8 @@ So here are my answers to [episode 535: It’s Even Embarrassing in Metric](http
 
 —-
 
-## Dan’s question; Where are we putting your social media energy these days?
+## Dan’s question
+### Where are we putting your social media energy these days?
 
 Just like Micah, I really don’t have a lot of energy to put out these days. I scroll threads and mastodon, reply here and there. I was using instagram a lot pre-baby but it’s gone down these days. 
 
@@ -19,7 +20,8 @@ Like Dan, I’m waiting for federation with Threads to be in place and maybe I�
 
 —-
 
-## Meg’s question: what subscribers are we canceling this year?
+## Meg’s question
+### What subscribers are we canceling this year?
 
 At the end of the year I did a bit of a purge to get expenses under control. Unfortunately that was mostly to podcasts instead of commercial streaming services as the rest of the family was adamantly against it. 
 
@@ -29,7 +31,8 @@ Finally I also cancelled F1TV, but I don’t think I’m strong enough to go wit
 
 —-
 
-## Micah’s question: our Apple Vision Pro thoughts
+## Micah’s question
+## Our Apple Vision Pro thoughts
 
 I don’t plan to get one. Price is too high. The technology looks amazing and from all the initial reactions from people that have used it, it looks promising. 
 
@@ -37,7 +40,8 @@ I’m more interested in the RayBan Meta Sunglasses. Too bad it’s linked to Me
 
 —-
 
-## Jeremy’s Question: what feature we want on our phones or computers 
+## Jeremy’s Question
+### What feature we want on our phones or computers
 
 Dan’s point about Siri rings so true to me. We started putting HomePod minis everywhere at home and it’s been great to control the smart devices at home. But every time you ask some knowledge question it sends you to your phone to do a search. That’s unacceptable in 2024. 
 
