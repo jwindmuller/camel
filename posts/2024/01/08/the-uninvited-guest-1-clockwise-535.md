@@ -9,7 +9,7 @@ The Uninvited Guest is my way of doing that to one of the must fun podcasts I li
 
 So here are my answers to [episode 535: It’s Even Embarrassing in Metric](https://www.relay.fm/clockwise/535).
 
-—-
+---
 
 ## Dan’s question
 ### Where are we putting your social media energy these days?
@@ -18,7 +18,7 @@ Just like Micah, I really don’t have a lot of energy to put out these days. I 
 
 Like Dan, I’m waiting for federation with Threads to be in place and maybe I’ll move back to mostly mastodon. 
 
-—-
+---
 
 ## Meg’s question
 ### What subscribers are we canceling this year?
@@ -29,7 +29,7 @@ But some bigger services were cancelled: Strava, funimation.  Day one was also c
 
 Finally I also cancelled F1TV, but I don’t think I’m strong enough to go without formula 1. 
 
-—-
+--- 
 
 ## Micah’s question
 ## Our Apple Vision Pro thoughts
@@ -38,7 +38,7 @@ I don’t plan to get one. Price is too high. The technology looks amazing and f
 
 I’m more interested in the RayBan Meta Sunglasses. Too bad it’s linked to Meta. 
 
-—-
+--- 
 
 ## Jeremy’s Question
 ### What feature we want on our phones or computers
