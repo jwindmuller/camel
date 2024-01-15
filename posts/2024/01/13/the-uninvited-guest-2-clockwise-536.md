@@ -42,7 +42,7 @@ One thing I'm _midldly_ interested in is the slew of Wifi 7 routers: it's still 
 
 Oh and as part of CES, Netflix just dropped a new trailer for the Three Body Problem show they are releasing soon:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/mogSbMD6EcY?si=GDGhGiDH4g2vjnyH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mogSbMD6EcY?si=GDGhGiDH4g2vjnyH" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
 
 I'm approaching this adaptation with scepticism, the trailers look too action-y. But go read the books, 100% recommended. 
 
@@ -65,4 +65,4 @@ Since then I moved to a Zowie EC2 and haven't had any double clicking issues. _k
 
 Back in Venezuela, morning TV was all boring stuff for kids, I don't think I remember anything specific. Now Sundays was the best, a Tv station would do "waking up cheerfully" from 6am showing cartoons all morning until noon. 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Pui89ozAx_Q?si=k94zt-2HOii9mbC1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Pui89ozAx_Q?si=k94zt-2HOii9mbC1" title="YouTube video player" frameborder="0" allowfullscreen></iframe>

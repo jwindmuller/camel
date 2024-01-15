@@ -66,7 +66,6 @@ The other one is that it needs to be put in a geostationary orbit which is aroun
 The distance and the weight make it impossible for to the rocket to land back.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/gdoehne">@gdoehne</a> Expendable. Future flights will go on Falcon Heavy or the upgraded Falcon 9.</p>&mdash; Elon Musk (@elonmusk) <a href="https://twitter.com/elonmusk/status/822926184719609856">January 21, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 The company has announced that they intend this mission to be the last time they have to discard a rocket since the next ones will use the new iteration of the Falcon 9 or the Falcon Heavy rockets which should have enough capacity to land back after any mission.
 

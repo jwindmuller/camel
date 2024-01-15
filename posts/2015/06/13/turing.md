@@ -54,6 +54,6 @@ Please stop, it is not worth it.
 
 Learn from these kids:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/eWCZIZwiCkY" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/eWCZIZwiCkY" frameborder="0" allowfullscreen></iframe>
 
 [^racist]: Not only this image is transphobic but also racist. Sad part is some people that use it just don't realize.
