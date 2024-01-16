@@ -180,17 +180,7 @@ ol {
 li p {
     display: inline-block;
 }
-blockquote {
-    margin-bottom: 20px;
-    margin-left: 30px;
-    padding: 1px 10px;
-    color: #4d4d4d;
-    border: #eadec4 1px solid;
-    background: rgba(255, 255, 255, 0.5);
-}
-blockquote p {
-    margin: 10px;
-}
+
 #main {
     font-weight: normal;
     line-height: 1.5em;
@@ -416,45 +406,14 @@ footer#end p a {
 .contact .social h1 {
     margin-top: -40px;
 }
-.permalink {
-    font-size: 0.8em;
-    display: flex;
-    margin-top: 3px;
-    span {
-        font-weight: bold;
-        text-shadow: rgba(255, 255, 255, 1) 1px 1px 0;
-    }
-    a {
-        display: flex;
-        padding-right: 10px;
-        .transition(all 1s);
-        border-radius: 12px;
-        &:before {
-            line-height: 1.1em;
-            max-width: 20px;
-            margin: 0 5px 0 0;
-            padding: 3px;
-            content: "◉ permalink:";
-            vertical-align: sub;
-            background: rgba(0, 0, 0, 0);
-            .border-top-radius(12px);
-            .border-bottom-radius(12px);
-            .transition(all 0.8s);
-            align-self: flex-end;
-            white-space: nowrap;
-            overflow: hidden;
-        }
-        &:hover {
-            background: #00363b;
-            margin-left: 6px;
-            color: #fff;
-            &:before {
-                max-width: 300px;
-                padding: 3px 6px;
-                background: rgba(255, 255, 255, 0.2);
-            }
-        }
-    }
+.Post--date {
+    color:#515151;
+    margin:0;
+    font-size: 1.6rem;
+}
+.Post--link {
+    color:#515151;
+    font-size: 1.5rem;
 }
 hr,
 hr:before,
@@ -538,9 +497,140 @@ hr.daybreak:after {
     width: 100%;
     height: 100%;
 }
+.Content--main {
+    font-size: 1.9rem;
+    font-weight: 600;
+    padding-top: 70px;
+    p:last-child {
+        margin-bottom: 0;
+    }
+    strong {
+        font-weight: 700;
+    }
+    li {
+        margin-bottom: 0.5em;
+    }
+}
+.Post--container {
+    img {
+        position: relative;
+        left: -5%;
+        display: block;
+        max-width: 110%;
+        margin: auto;
+        border: rgba(0, 0, 0, 0.2) 4px solid;
+        border-radius: 8px;
+        -webkit-box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
+        -moz-box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
+    }
+    a {
+        text-decoration: underline;
+    }
+    blockquote {
+        margin-bottom: 20px;
+        margin-left: 30px;
+        padding: 1px 10px;
+        color: #4d4d4d;
+        border: #eadec4 1px solid;
+        background: rgba(255, 255, 255, 0.5);
+    }
+    p + blockquote,
+    blockquote + p  {
+        margin-top: 0;
+    }
+    blockquote {
+        p, 
+        p:last-child {
+            margin: 10px;
+        }
+        
+    }
+}
+.Post--header {
+    margin-bottom: 1em;
+    a {
+        text-decoration: none;
+    }
+}
+.Header--container {
+    position: fixed;
+    a {
+        text-decoration: none;
+        margin-right: 6px;
+    }
+    img {
+        width: 25px;
+    }
+}
+.Header--social {
+    margin: 15px 0 0 0;
+    display: flex;
+    justify-content: flex-end;
+}
+.Header--menu {
+    font-size: 2rem;
+    text-align: right;
+    margin: 20px 0;
+    a {
+        .transition(font-size 0.2s);
+        &:hover {
+            font-size: 2.1rem;
+        }
+    }
+}
+@media (min-width: @screen-md) {
+}
+@media (max-width: @screen-md) {
+    .Header--container {
+        position: static;
+    }
+}
+@media (max-width: 480px) {
+    .Header--container {
+        text-align: center;
+        h1 {
+            margin-top: 20px;
+        }
+    }
+    .Header--social {
+        width: 100%;
+        padding-right: 10px;
+    }
+    .Header--menu {
+        position: absolute;
+        top: 5px;
+        border-bottom: #bdbdbd 1px solid;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        text-align: left;
+        text-align: left;
+    }
+    .Content--main {
+        padding: 20px 0 0 0;
+    }
+    .Post--container {
+        padding: 0;
+    }
+}
+
+
+
 @media screen and (max-width: 760px) {
     #top nav {
         padding-right: 20px;
+    }
+    .Post--container img {
+        left:0;
+        width:100%;
+    }
+    .Post--header-title {
+        font-size: 2.2rem;
+    }
+    .Post--container blockquote {
+        margin-left: 0;
+        padding: 0;
     }
 }
 @media screen and (max-width: 630px) {
@@ -561,7 +651,7 @@ hr.daybreak:after {
     blockquote {
         overflow: auto;
         width: 100%;
-        margin: 0;
+        // margin: 0;
     }
 }
 @media screen and (max-width: 520px) {
@@ -681,103 +771,5 @@ hr.daybreak:after {
     }
     #comments p:first-child {
         margin: 0;
-    }
-}
-.Content--main {
-    font-size: 1.9rem;
-    font-weight: 600;
-    padding-top: 70px;
-    p:last-child {
-        margin-bottom: 0;
-    }
-    strong {
-        font-weight: 700;
-    }
-    li {
-        margin-bottom: 0.5em;
-    }
-}
-.Post--container {
-    img {
-        position: relative;
-        left: -5%;
-        display: block;
-        max-width: 110%;
-        margin: auto;
-        border: rgba(0, 0, 0, 0.2) 4px solid;
-        border-radius: 8px;
-        -webkit-box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
-        -moz-box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
-        box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
-    }
-    a {
-        text-decoration: underline;
-    }
-}
-.Post--header {
-    margin-bottom: 1em;
-    a {
-        text-decoration: none;
-    }
-}
-.Header--container {
-    position: fixed;
-    a {
-        text-decoration: none;
-        margin-right: 6px;
-    }
-    img {
-        width: 25px;
-    }
-}
-.Header--social {
-    margin: 15px 0 0 0;
-    display: flex;
-    justify-content: flex-end;
-}
-.Header--menu {
-    font-size: 2rem;
-    text-align: right;
-    margin: 20px 0;
-    a {
-        .transition(font-size 0.2s);
-        &:hover {
-            font-size: 2.1rem;
-        }
-    }
-}
-@media (min-width: @screen-md) {
-}
-@media (max-width: @screen-md) {
-    .Header--container {
-        position: static;
-    }
-}
-@media (max-width: 480px) {
-    .Header--container {
-        text-align: center;
-        h1 {
-            margin-top: 20px;
-        }
-    }
-    .Header--social {
-        width: 100%;
-        padding-right: 10px;
-    }
-    .Header--menu {
-        position: absolute;
-        top: 5px;
-        border-bottom: #bdbdbd 1px solid;
-        width: 100%;
-        margin: 0;
-        padding: 0;
-        text-align: left;
-        text-align: left;
-    }
-    .Content--main {
-        padding: 20px 0 0 0;
-    }
-    .Post--container {
-        padding: 0;
     }
 }

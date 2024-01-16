@@ -1,4 +1,4 @@
-@@ Title=Wisdom by Merlin Mann
+@@ Title=Wisdom, by Merlin Mann
 @@ Date=2023-09-07
 @@ Link=https://github.com/merlinmann/wisdom/blob/master/wisdom.md
 
