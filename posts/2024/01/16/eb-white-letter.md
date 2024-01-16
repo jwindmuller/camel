@@ -1,6 +1,7 @@
 @@ Title=E.B. White’s Beautiful Letter to a Man Who Had Lost Faith in Humanity
 @@ Date=2024-01-16
 @@ Link=https://www.themarginalian.org/2014/05/06/e-b-white-letters-of-note-book/
+@@ LinkText=themarginalian.org
 
 Beautiful words to come back to when we feel discouraged by the [grim state of things](/2023/09/17/nobody-is-driving). 
 

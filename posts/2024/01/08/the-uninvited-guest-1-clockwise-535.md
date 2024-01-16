@@ -1,7 +1,7 @@
 @@ Title=The Uninvited Guest #1: Clockwise 535
 @@ Date=2024-01-08
 @@ Link=https://www.relay.fm/clockwise/535
-
+@@ LinkText=Clockwise #535
 
 Podcasts have this magic where you feel like you’re sitting with the hosts and listening to their conversation. From time to time you even want to intervene and say what you think. 
 

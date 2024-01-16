@@ -1,15 +1,21 @@
-<article class="Post--container">
+<article class="Post--container{{#if Link}} Post--container-link{{/if}}">
     <header class="Post--header">
         <h1 class="Post--header-title">
-    {{#if Link}}
-            <a class="Post--header-title-link" href="{{Link}}">{{Title}}</a><br />
-            
-    {{else}}
             <a class="Post--header-title-link" href="{{relativeLink}}">{{Title}}</a>
-    {{/if}}
         </h1>
-        <p class="permalink">
+        
+        <p class="Post--date">
             {{{formatPostDate Date}}}
-            <a href="{{relativeLink}}" title="Permakink to this post">{{Title}}</a>
         </p>
+        {{#if Link}}
+            <p class="Post--link">
+                <a href="{{Link}}">
+                    {{#if LinkText}}
+                        {{LinkText}}
+                    {{else}}
+                        {{Link}}
+                    {{/if}}
+                </a>
+            </p>
+        {{/if}}
     </header>
