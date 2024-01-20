@@ -3,7 +3,7 @@
 @@ Link=https://nightshade.cs.uchicago.edu/whatis.html
 @@ LinkText=What Is Nightshade?
 
-Found via [this thread](https://www.threads.net/@hatsunama/post/CyyCfFEOw9E/?igshid=MzRlODBiNWFlZA==) This person calls it "deeply troubling" but is getting a lot of pushback in the replies, deservedly.
+Found via [this thread](https://www.threads.net/@hatsunama/post/CyyCfFEOw9E/?igshid=MzRlODBiNWFlZA==). This person calls it "deeply troubling" but is getting a lot of pushback in the replies, deservedly.
 
 Nightshade is a tool that artists can use to avoid their artwork from being used _successfully_ in AI training. From their site:
 
