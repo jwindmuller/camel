@@ -19,7 +19,9 @@ So many articles related to the Macintosh’s 40th anniversary, to little time�
 
 [Dr. Drang’s Own Mac 40Th Anniversary Draft](https://leancrew.com/all-this/2024/01/my-mac-40th-anniversary-draft/)
 
-I want to do the same, just like I started doing with [Clockwise](2024/01/23/the-uninvited-guest-3-clockwise-537) I wanted to participate in this podcast very much, I’ll write it up as soon as I can. Today’s been very busy. 
+> I don’t have the sort of encyclopedic Mac knowledge the draft participants--Shelly Brisbin, Stephen Hackett, Dan Moren, Jason Snell, and the aforementioned Johns--have, but I do want to mention what my picks would be for two of the categories: first Mac and best/favorite Mac software.
+
+I want to do the same but got all categories, just like I started doing with [Clockwise](2024/01/23/the-uninvited-guest-3-clockwise-537) I wanted to participate in this podcast very much, I’ll write it up as soon as I can. Today’s been very busy. 
 
 And finally (there are many more, but I couldn’t keep up).
 
