@@ -7,9 +7,9 @@ Roy Tanck, at the end of 2023, posted a well written plea to switch to [Firefox]
 
 > if there’s one tech New Year’s resolution I’d encourage you to have, it’s switching to the only remaining ethical web browser, [Firefox](https://firefox.com/). 
 
-He provides two[ref:third-option] very valid reasons: privacy, and to avoid a browser engine monopoly 
+He provides two[^ref:third-option] very valid reasons: privacy, and to avoid a browser engine monopoly 
 
-[ref:third-option]: There’s a third reason, probably the most important for day to day use but I’ll let you read that on his post. 
+[^ref:third-option]: There’s a third reason, probably the most important for day to day use but I’ll let you read that on his post. 
 
 > **Privacy**
 > 
