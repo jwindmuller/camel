@@ -23,3 +23,4 @@ He provides two[^ref:third-option] very valid reasons: privacy, and to avoid a b
 
 Allowing one company to control what gets implemented and when leads to stagnation. Competition is healthy. 
 
+Go give Firefox a chance.
