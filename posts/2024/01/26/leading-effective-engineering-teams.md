@@ -37,6 +37,6 @@ Closely related to the previous one, but this time directly associated with the 
 
 ---
 
-Having  led a development team for the past several years, many of these hit close to home. Having not had control over several of these factors I have focused on the ones that I have more control over: providing a safe space make mistakes, learn and share knowledge. 
+Having  led a development team for the past several years, many of these hit close to home. Having not had control over several of these factors I have focused on the ones that I have more control over: providing a safe space to try and make mistakes, learn, and share knowledge. 
 
 What I can certainly say from experience is that excelling at one or two of these factors is definitely not enough, unhappiness and discouragement crops up and productivity takes a hit. 
