@@ -1,7 +1,7 @@
 @@ Title= What Produces Effective Engineering Teams
 @@ Link=https://addyosmani.com/blog/effective-teams/
 @@ LinkText=addyosmani.com
-@@ Date= 2024-01-26T16:55:09-07:00
+@@ Date=2024-01-26T16:55:09-07:00
 
 Addy Osmani shares the lessons learned from "Project Aristotle" at Google, a two-year initiative back in 2016 that studied what made  teams successful, what they found is that these 5 key factors have the biggest impact:
 
