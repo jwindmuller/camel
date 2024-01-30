@@ -45,7 +45,7 @@ Yes I have enabled it. I’m still unsure how the device determines which locati
 
 I’m not happy with this trend. The one changing for me recently is Amazon Prime Video, but I’m not watching enough shows at the moment to justify changing the subscription proactively. I’m gonna wait and see, the end result may be that I pay for the ad-free tier or I cancel altogether. 
 
-The service that’s tempting me a lot is YouTube, i watch enough that having an ad-free experience may become worth it, if it wasn’t so expensive though. 
+The service that’s tempting me a lot is YouTube, I watch enough that having an ad-free experience may become worth it, if only it wasn’t so expensive though. 
 
 ---
 
