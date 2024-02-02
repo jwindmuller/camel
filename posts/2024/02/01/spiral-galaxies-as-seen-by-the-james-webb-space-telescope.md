@@ -1,4 +1,4 @@
-@@ Date=2024-01-29T18:01:48-07:00
+@@ Date=2024-01-01T17:59:49-07:00
 @@ Title=Spiral Galaxies as Seen by the James Webb Space Telescope
 @@ Link=https://science.nasa.gov/missions/webb/nasas-webb-depicts-staggering-structure-in-19-nearby-spiral-galaxies/
 @@ LinkText=NASA’s Webb Depicts Staggering Structure in 19 Nearby Spiral Galaxies
