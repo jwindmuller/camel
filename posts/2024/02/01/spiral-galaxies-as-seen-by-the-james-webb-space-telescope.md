@@ -8,7 +8,7 @@ NASA has released new photos of multiple spiral galaxies as "seen" by the James 
 
 ![](/2024/02/01/jwt.png)
 
-The article also shows the same galaxies as seen by the Hubble telescope. Hubble was designed to mostly observe ultraviolet and visible light, the contrast with the JWT’s capacity to observe the infrared spectrum is a marked contrast. 
+The article also shows the same galaxies as seen by the Hubble telescope. Hubble was designed to mostly observe ultraviolet and visible light, the comparison with the JWT’s capacity to observe the infrared spectrum is a marked contrast. 
 
 > Hubble’s showcase visible light. Dust absorbs ultraviolet and visible light, and then re-emits it in the infrared. In Webb's images, we see dust glowing in infrared light. In Hubble’s images, dark regions are where starlight is absorbed by dust.
 
