@@ -6,7 +6,7 @@
 NASA has released new photos of multiple spiral galaxies as "seen" by the James Webb Telescope, on the linked article you can see them all and download them in very high resolution. 
 
 
-![](/2024/02/01/galaxies/jwt.png)
+![](/2024/02/01/jwt.png)
 
 The article also shows the same galaxies as seen by the Hubble telescope. Hubble was designed to mostly observe ultraviolet and visible light, the contrast with the JWT’s capacity to observe the infrared spectrum is a marked contrast. 
 
@@ -14,8 +14,8 @@ The article also shows the same galaxies as seen by the Hubble telescope. Hubble
 
 Almost like a negative, each observing the same part of space but seeing different aspects of it. 
 
-![](/2024/02/01/galaxies/hubble.png)
+![](/2024/02/01/hubble.png)
 
 The contrast is really something when composited:
 
-![](/2024/02/01/galaxies/composite.png)
+![](/2024/02/01/composite.png)
