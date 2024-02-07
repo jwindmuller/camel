@@ -1,5 +1,6 @@
 @@ Date=2024-02-07T07:56:37-07:00
 @@ Title=Code Reviews Are Not Made of Rubber
+@@ Image=/2024/02/07/rubber-stamping-code.jpg
 
 As a software engineering manager I believe that my main goal is to ship code. Shipped code falls into 2 categories: features and improvements. 
 
