@@ -3,7 +3,7 @@
 @@ Link=https://www.grammy.com/videos/tracy-chapman-luke-combs-fast-car-2024-grammys-performance-66th-annual-grammy-awards
 @@ LinkText=grammy.com
 
-![](/2024/02/12/chapman-combs.jpg)
+![](@@SiteRoot@@/2024/02/12/chapman-combs.jpg)
 
 
 I mentioned [that this had happened when I shared the video to Chapman’s first time playing this song live](/2024/02/04/tracy-chapman-fast-car-wembley-1988).
