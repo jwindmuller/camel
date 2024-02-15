@@ -414,7 +414,10 @@ function init() {
     loadHeaderFooter('defaultTags.html', function (data) {
         // Note this comes in as a flat string; split on newlines for parsing metadata.
         siteMetadata = parseMetadata(data.split('\n'));
-
+        if (process.env.SITE_ROOT) {
+            siteMetadata.SiteRoot = process.env.SITE_ROOT;
+        }
+        
         // This relies on the above, so nest it.
         loadHeaderFooter('header.html', function (data) {
             headerSource = data;
