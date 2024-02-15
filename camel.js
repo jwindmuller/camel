@@ -603,7 +603,7 @@ function generateRss(request, feedUrl, linkGenerator, completion) {
 		feed_url: siteMetadata.SiteRoot + feedUrl,
 		site_url: siteMetadata.SiteRoot,
 		image_url: siteMetadata.SiteRoot + '/images/favicon.png',
-		author: 'Your Name',
+		author: siteMetadata.Author,
 		copyright: '2013-' + new Date().getFullYear() + ' Your Name',
 		language: 'en',
 		pubDate: new Date().toString(),
