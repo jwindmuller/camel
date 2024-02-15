@@ -16,11 +16,11 @@ I do feel that we are not doing enough.
 
 The wildfires every year are something we have gotten used to and that’s scary.
 
-![A train in the in front of a orange-gray smokey sky. The train reads “Building America”, which is ironic](/2023/09/17/smoke-train.jpg)
+![A train in the in front of a orange-gray smokey sky. The train reads “Building America”, which is ironic](@@SiteRoot@@/2023/09/17/smoke-train.jpg)
 
 The receding ice in the poles and glaciers, and we keep going. 
 
-![A panoramic photo of the Athabasca Glacier, two big mountains and in the middle the glacier. The walk to this glacier has markers showing how far down the glacier used to reach](/2023/09/17/athabasca-glacier.jpg)
+![A panoramic photo of the Athabasca Glacier, two big mountains and in the middle the glacier. The walk to this glacier has markers showing how far down the glacier used to reach](@@SiteRoot@@/2023/09/17/athabasca-glacier.jpg)
 
 Sometimes I feel I do my part, most of the time I feel I could do more. Planting drought resistant clover lawns and selling our second car. 
 

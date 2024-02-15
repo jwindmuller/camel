@@ -7,4 +7,4 @@
 
 For example, Toms make the  world safer:
 
-[![](/2024/02/02/1882_popularity-of-the-first-name-thomas_correlates-with_motor-vehicle-thefts-in-maine.png)](https://tylervigen.com/spurious/correlation/1882_popularity-of-the-first-name-thomas_correlates-with_motor-vehicle-thefts-in-maine)
+[![](@@SiteRoot@@/2024/02/02/1882_popularity-of-the-first-name-thomas_correlates-with_motor-vehicle-thefts-in-maine.png)](https://tylervigen.com/spurious/correlation/1882_popularity-of-the-first-name-thomas_correlates-with_motor-vehicle-thefts-in-maine)

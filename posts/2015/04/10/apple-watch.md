@@ -31,7 +31,7 @@ I have not used a watch in a long time but my expectation for all the models was
 
 The milanese loop has a very strong magnet and it took me a couple of tries to separate it to adjust it around my wrist which means that once you adjust it, it won’t go anywhere.
 
-![Milanese + Hair](/2015/04/10/hair-and-watch.png)
+![Milanese + Hair](@@SiteRoot@@/2015/04/10/hair-and-watch.png)
 
 The leather loop band felt very safe too with a similarly strong magnet. This band was also my candidate to buy as a more formal option, but to my dismay it’s not available in 38mm.
 

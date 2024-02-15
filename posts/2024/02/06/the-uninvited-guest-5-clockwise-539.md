@@ -5,7 +5,7 @@
 
 The Uninvited Guest is my way of participating on the Clockwise podcast.  
 
-Previous one can be found [here](/2024/01/30/the-uninvited-guest-4-clockwise-538)
+Previous one can be found [here](@@SiteRoot@@/2024/01/30/the-uninvited-guest-4-clockwise-538)
 And here are my answers to Clockwise 
 
 ---
@@ -13,7 +13,7 @@ And here are my answers to Clockwise
 ## Dan's question
 ### Apple’s EU Changes: Meaningful Changes or Poison Pill?
 
-When [I covered Jon Gruber’s analysis of the DMA](/2024/01/27/apple-eu-dma)
+When [I covered Jon Gruber’s analysis of the DMA](@@SiteRoot@@/2024/01/27/apple-eu-dma)
 
 > it does show that Apple is going about this in a way that allows them to maintain as much control over their platforms as they think they can
 
@@ -33,7 +33,7 @@ I haven’t been mobile for years so I wasn’t even aware these were a thing. J
 ## Mikah's question
 ### What Browser are You Using?
 
-I’m a fan of Firefox and I think [you should use it as well](/2024/01/24/switch-to-firefox).
+I’m a fan of Firefox and I think [you should use it as well](@@SiteRoot@@/2024/01/24/switch-to-firefox).
 
 For web development I still like the chromium developer tools though so I tend to use chromium based browsers, Brave until I found myself strongly disagreeing with its CEO’s ideas. I use Edge these days. 
 

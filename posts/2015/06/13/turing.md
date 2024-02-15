@@ -3,7 +3,7 @@
 
 <span class="wide-image">
 
-![Protrait of Alan Turing](/2015/06/13/turing.jpg)
+![Protrait of Alan Turing](@@SiteRoot@@/2015/06/13/turing.jpg)
 
 </span>
 
@@ -26,7 +26,7 @@ So I implore you, if you ever have a thought that has even a bit of prejudice in
 
 <span class="inline-image offset-right" style="margin:-40px -40px 40px 80px">
 
-![Caitlyn Jenner in the cover of Vanity Fair Magazine](/2015/06/13/caitlyn-jenner.jpg)
+![Caitlyn Jenner in the cover of Vanity Fair Magazine](@@SiteRoot@@/2015/06/13/caitlyn-jenner.jpg)
 
 </span>
 
@@ -36,7 +36,7 @@ The direct attacks were pretty bad but what really made me sad were the slight d
 
 <span class="inline-image offset-left">
 
-![racist.jpg](/2015/06/13/racist.jpg)
+![racist.jpg](@@SiteRoot@@/2015/06/13/racist.jpg)
 
 </span>
 

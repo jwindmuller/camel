@@ -11,7 +11,7 @@ The entire article is worth your time, my favourite part:
 
 Also made me think about how companies that aim for excellence always keep training their employees even when they fear they may leave:
 
-![](/2015/03/09/ceo-cfo.jpg)
+![](@@SiteRoot@@/2015/03/09/ceo-cfo.jpg)
 
 It may be the shortage of software developers worldwide or, like the article says, a "complete paranoia" that drives companies to ask the most convoluted questions to weed out the b-types and aim only to hire the best.
 

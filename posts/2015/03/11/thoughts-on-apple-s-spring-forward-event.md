@@ -64,7 +64,7 @@ Apple is billing the watch as the most personal device they have created and thi
 
 After a short introduction, Tim Cook [showed a slide](http://www.apple.com/live/2015-mar-event/?timecode=3197)  that made me think of another [famous Apple presentation](https://www.youtube.com/watch?v=c_m2F_ph_uU&t=137) .
 
-![Time keeping, relations, fitness](/2015/03/11/apple-watch-3things.png)
+![Time keeping, relations, fitness](@@SiteRoot@@/2015/03/11/apple-watch-3things.png)
 
 With this slide Apple positioned the watch as 3 things:
 

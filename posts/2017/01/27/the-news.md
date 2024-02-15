@@ -42,7 +42,7 @@ Samsung also announced they will not shy away from the Note brand, so expect a S
 - [Recall status][samsung-recall]
 - [Note Brand goes on][samsung-note-8]
 
-[samsung]: /2017/01/27/samsung.jpg
+[samsung]: @@SiteRoot@@/2017/01/27/samsung.jpg
 [samsung-investigation]: https://www.wired.com/2017/01/why-the-samsung-galaxy-note-7-kept-exploding
 [samsung-recall]:  http://www.techtimes.com/articles/192206/20170113/samsung-galaxy-note-7-more-than-96-percent-of-recalled-smartphones-returned.htm
 [samsung-note-8]: http://www.theverge.com/2017/1/23/14356594/samsung-galaxy-note-8-brand-after-battery-explosion
@@ -87,7 +87,7 @@ This week Lucasfilms announced the name of the next Star Wars movie, so skip thi
 
 It will be called The Last Jedi and will continue the original Skywalker saga that's been going for 7 episodes... 4 episodes?
 
-![](/2017/01/27/star-wars.jpg)
+![](@@SiteRoot@@/2017/01/27/star-wars.jpg)
 
 The movie is expected to release on December 15, I wonder if we'll ever get tired of the yearly Star Wars movie? I know I won't.
 
@@ -135,7 +135,7 @@ The report also makes it a point to identify that PC gamers are very enthusiasti
 
 Non the less, high end parts still took the biggest chunk of the market with 43%, the midrange 35% and the low end 22%
 
-![](/2017/01/27/pc-gaming-report.png)
+![](@@SiteRoot@@/2017/01/27/pc-gaming-report.png)
 
 It's gonna be interesting to see this same report next year since a lot of people will be finally making their upgrade decisions after AMD launches their Ryzen and Vega lines.
 

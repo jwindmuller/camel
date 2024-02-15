@@ -5,7 +5,7 @@
 
 The Uninvited Guest is my way of participating on the Clockwise podcast.  
 
-Previous one can be found [here](/2024/01/23/the-uninvited-guest-3-clockwise-537).
+Previous one can be found [here](@@SiteRoot@@/2024/01/23/the-uninvited-guest-3-clockwise-537).
 
 And here are my answers to [Clockwise #538](https://www.relay.fm/clockwise/538)
 
@@ -16,7 +16,7 @@ And here are my answers to [Clockwise #538](https://www.relay.fm/clockwise/538)
 
 My main screen has two main widgets: a stack of widgets that contains: photos, calendar, world clock, overcast, and music. The other widget is my activity rings. 
 
-![Screenshot of my Home Screen, shows the described widgets and some of my main apps](/2024/01/30/home-screen.png)
+![Screenshot of my Home Screen, shows the described widgets and some of my main apps](@@SiteRoot@@/2024/01/30/home-screen.png)
 
 Swiping to the left I have my home smart thermostat, battery levels, and weather. 
 

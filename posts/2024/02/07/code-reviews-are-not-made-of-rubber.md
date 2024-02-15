@@ -1,6 +1,6 @@
 @@ Date=2024-02-07T07:56:37-07:00
 @@ Title=Code Reviews Are Not Made of Rubber
-@@ Image=/2024/02/07/rubber-stamping-code.jpg
+@@ Image=@@SiteRoot@@/2024/02/07/rubber-stamping-code.jpg
 
 As a software engineering manager I believe that my main goal is to ship code. Shipped code falls into 2 categories: features and improvements. 
 
@@ -49,7 +49,7 @@ Adopting code reviews but treating them like a rubber stamp is the worst option.
 Hopefully your The Business™ understands why it’s important.[^devs-are-not-busy]
 
 Here’s a funny image of code being rubber stamped because why not?
-![](/2024/02/07/rubber-stamping-code.jpg)
+![](@@SiteRoot@@/2024/02/07/rubber-stamping-code.jpg)
 
 [^storm]: Not the best metaphor I know. In my mind I have this hike we did once, [15 km (8.5mile)](https://hikebiketravel.com/goat-lake-hike/) total with 525m (1,722 ft) elevation gain, not too bad on paper until you find out that the first 4km are mostly flat so you do that elevation in 3.5km and your thighs are burning. All that to be rewarded with one of the ugliest lakes ever. And then on the way back a storm forms and you worry of lightning while hiking down on a very steep, scree-filled, muddy downhill path… But I digress…
 

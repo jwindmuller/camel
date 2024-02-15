@@ -3,7 +3,7 @@
 @@ Link=https://www.themarginalian.org/2014/05/06/e-b-white-letters-of-note-book/
 @@ LinkText=themarginalian.org
 
-Beautiful words to come back to when we feel discouraged by the [grim state of things](/2023/09/17/nobody-is-driving). 
+Beautiful words to come back to when we feel discouraged by the [grim state of things](@@SiteRoot@@/2023/09/17/nobody-is-driving). 
 
 It's a bit trite, but we try and try again never losing hope. 
 

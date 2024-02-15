@@ -5,7 +5,7 @@
 
 The Uninvited Guest is my way of participating on the Clockwise podcast.  
 
-Previous one can be found [here](/2024/01/13/the-uninvited-guest-2-clockwise-536). 
+Previous one can be found [here](@@SiteRoot@@/2024/01/13/the-uninvited-guest-2-clockwise-536). 
 
 And here are my answers Clockwise [537: All I Found Were Three Apple TV Remotes](http://relay.fm/clockwise/537)
 

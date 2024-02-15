@@ -5,7 +5,7 @@
 
 The Uninvited Guest is my way of participating on the Clockwise podcast.  
 
-Previous one can be found [here](/2024/01/08/the-uninvited-guest-1-clockwise-535). 
+Previous one can be found [here](@@SiteRoot@@/2024/01/08/the-uninvited-guest-1-clockwise-535). 
 
 
 And here are my answers Clockwise [#536: Spay and Neuter Your Pets](https://www.relay.fm/clockwise/536)

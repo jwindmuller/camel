@@ -5,5 +5,5 @@
 
 Julia Evans wrote an article describing the contents of the `.git` folder. It's and expanded description of this [comic she also made](https://social.jvns.ca/@b0rk/111806048891293813):
 
-![A one-page introduction to what .git contains](/2024/01/27/julia-evans-git.png)
+![A one-page introduction to what .git contains](@@SiteRoot@@/2024/01/27/julia-evans-git.png)
 
