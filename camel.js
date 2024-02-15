@@ -32,6 +32,7 @@ var Handlebars = require('handlebars');
 var version = require('./package.json').version;
 var Twitter = require('twitter');
 var basicAuth = require('basic-auth');
+var path = require('path');
 var twitterClient = new Twitter({
 	consumer_key: process.env.TWITTER_CONSUMER_KEY,
 	consumer_secret: process.env.TWITTER_CONSUMER_SECRET,
@@ -248,6 +249,9 @@ function generateHtmlAndMetadataForFile(file) {
     return fetchFromCache(file);
 }
 
+function normalizeFilePath(filePath) {
+	return filePath.replaceAll(path.sep, '/');
+}
 // Gets all the posts, grouped by day and sorted descending.
 // Completion handler gets called with an array of objects.
 // Array
@@ -270,8 +274,13 @@ function allPostsSortedAndGrouped(completion) {
         completion(allPostsSortedGrouped);
     } else {
         qfs.listTree(postsRoot, function (name, stat) {
+			name = normalizeFilePath(name);
             return postRegex.test(name);
         }).then(function (files) {
+			files = files.map(function(file) {
+				return normalizeFilePath(file);
+			});
+			
             // Lump the posts together by day
             var groupedFiles = _.groupBy(files, function (file) {
                 var parts = file.split('/');
@@ -316,7 +325,9 @@ function allPostsSortedAndGrouped(completion) {
 
             allPostsSortedGrouped = retVal;
             completion(retVal);
-        });
+        }).catch(function(err) {
+			console.log(err);
+		});
     }
 }
 
@@ -472,6 +483,27 @@ function allPostsPaginated(completion) {
 function send404(response, file) {
 	console.log('404: ' + file);
     response.status(404).send(generateHtmlForFile('posts/404.md'));
+}
+
+function sendStaticFile(file, response) {
+	if (file.endsWith('.md')) {
+		return false;
+	}
+
+	var stat = null;
+	try {
+		stat = fs.statSync(`${file}.md`);
+	} catch(e) {
+		// nothing
+	}
+	
+	if (stat !== null) {
+		return false;
+	}
+
+
+	response.sendFile(file, {root:__dirname});
+	return true;
 }
 
 function loadAndSendMarkdownFile(file, response) {
@@ -849,6 +881,10 @@ app.get('/:year/:month/:day', function (request, response) {
 // Get a blog post, such as /2014/3/17/birthday
 app.get('/:year/:month/:day/:slug', function (request, response) {
     var file = postsRoot + request.params.year + '/' + request.params.month + '/' + request.params.day + '/' + request.params.slug;
+	
+	if (sendStaticFile(file, response)) {
+		return;
+	};
 
     loadAndSendMarkdownFile(file, response);
 });
