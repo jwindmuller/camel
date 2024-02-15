@@ -5,7 +5,7 @@
 
 The Uninvited Guest is my way of participating on the Clockwise podcast.  
 
-Previous one can be found [here](/2024/02/13/the-uninvited-guest-5-clockwise-540.md). 
+Previous one can be found [here](/2024/02/13/the-uninvited-guest-5-clockwise-540). 
 
 And here are my answers to Clockwise 541.
 
