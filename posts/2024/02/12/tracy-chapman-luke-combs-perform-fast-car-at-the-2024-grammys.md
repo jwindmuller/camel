@@ -9,5 +9,5 @@
 
 I mentioned [that this had happened when I shared the video to Chapman’s first time playing this song live](@@SiteRoot@@/2024/02/04/tracy-chapman-fast-car-wembley-1988).
 
-I’m glad this is finally availableA. ~, too bad it doesn’t have an option to embed the video.~
+I’m glad this is finally available. ~~, too bad it doesn’t have an option to embed the video.~~
 
