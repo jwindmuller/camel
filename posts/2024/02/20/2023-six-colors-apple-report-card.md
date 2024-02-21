@@ -5,7 +5,9 @@
 
 > It’s time for our annual look back on Apple’s performance during the past year, as seen through the eyes of writers, editors, developers, podcasters, and other people who spend an awful lot of time thinking about Apple.
 
-Interesting numbers but nothing too unsurprising. The most salient categories for me are the iPad, wearables, and HomeKit. 
+Interesting numbers but nothing too surprising, it’s a long read but very well worth your click. 
+
+The most salient categories for me are the iPad, wearables, and HomeKit. 
 
 ## iPad 
 
