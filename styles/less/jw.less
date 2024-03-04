@@ -243,7 +243,8 @@ section.photos img.themed {
     padding: 5px;
 }
 nav ul li {
-    display: inline;
+    display: block;
+    list-style: none;
 }
 nav ul li a {
     padding-left: 10px;
@@ -588,34 +589,58 @@ hr.daybreak:after {
         }
     }
 }
-@media (min-width: @screen-md) {
-}
+
 @media (max-width: @screen-md) {
     .Header--container {
-        position: static;
-    }
-}
-@media (max-width: 480px) {
-    .Header--container {
-        text-align: center;
+        position: relative;
         h1 {
             margin-top: 20px;
         }
+        nav {
+            text-align: left;
+        }
     }
-    .Header--social {
-        width: 100%;
-        padding-right: 10px;
+    nav ul li {
+        display: inline;
+    }
+    .sidebar {
+        max-width: 400px;
+        h1 a img.logo {
+            width: 100%;
+        }
+    }
+    #top {
+        position: relative;
+        margin: 0;
+    }
+    #top .sidebar {
+        position: static;
+        margin: 0;
+        padding: 30px 0 0 0;
     }
     .Header--menu {
         position: absolute;
         top: 5px;
         border-bottom: #bdbdbd 1px solid;
-        width: 100%;
+        width: auto;
         margin: 0;
         padding: 0;
         text-align: left;
         text-align: left;
+        display: inline-flex;
+        min-width: 185px;
     }
+    .Content--main {
+        padding-top: 10px;
+    }
+}
+@media (max-width: @screen-xs) {
+    
+    .Header--social {
+        width: 100%;
+        padding-right: 10px;
+    }
+    
     .Content--main {
         padding: 20px 0 0 0;
     }
@@ -715,15 +740,7 @@ hr.daybreak:after {
         max-width: 100%;
         margin: 0;
     }
-    #top {
-        position: relative;
-        margin: 0;
-    }
-    #top .sidebar {
-        position: static;
-        margin: 0;
-        padding: 30px 0 0 0;
-    }
+    
     #top .sidebar div.social {
         margin: 10px 35px 0 0;
     }
@@ -779,3 +796,4 @@ hr.daybreak:after {
         margin: 0;
     }
 }
+
