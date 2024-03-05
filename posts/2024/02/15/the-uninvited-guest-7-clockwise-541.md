@@ -1,11 +1,11 @@
-@@ Title=The Uninvited Guest #6: Clockwise 541
+@@ Title=The Uninvited Guest #7: Clockwise 541
 @@ Date=2024-02-15T07:06:13-07:00
 @@ Link=https://www.relay.fm/clockwise/541
 @@ LinkText=Clockwise #541
 
 The Uninvited Guest is my way of participating on the Clockwise podcast.  
 
-Previous one can be found [here](/2024/02/13/the-uninvited-guest-5-clockwise-540). 
+Previous one can be found [here](@@SiteRoot@@/2024/02/13/the-uninvited-guest-6-clockwise-540). 
 
 And here are my answers to Clockwise 541.
 
