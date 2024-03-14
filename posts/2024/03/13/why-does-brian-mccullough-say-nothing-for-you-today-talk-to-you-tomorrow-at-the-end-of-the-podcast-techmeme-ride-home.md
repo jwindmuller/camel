@@ -4,7 +4,7 @@
 
 I’m a fairly recent listener of the Techmeme Ride Home podcast and I always wondered why some times the episodes would end with “Nothing for you today, talk to you tomorrow” and [today's episode finally explained it](https://overcast.fm/+TRbWc3BBQ).
 
-<video controls >  
+<video controls width="100%">  
   <source src="/2024/03/13/techmeme-nothing.mp4" type="video/mp4">
 </video>
 
