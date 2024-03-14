@@ -4,8 +4,8 @@
 
 I’m a fairly recent listener of the Techmeme Ride Home podcast and I always wondered why some times the episodes would end with “Nothing for you today, talk to you tomorrow” and [today's episode finally explained it](https://overcast.fm/+TRbWc3BBQ).
 
-<video controls>  
-  <source src="@@SiteRoot@@/2024/03/13/techmeme-nothing.mp4" type="video/mp4">
+<video controls >  
+  <source src="/2024/03/13/techmeme-nothing.mp4" type="video/mp4">
 </video>
 
 > I often have something to say outside the regular confines of the regular show, and when I don’t I say "Nothing for you today, talk to you tomorrow"
