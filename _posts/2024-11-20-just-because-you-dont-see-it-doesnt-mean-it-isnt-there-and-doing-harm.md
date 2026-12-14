@@ -1,7 +1,11 @@
-@@ Date=2024-11-20T22:24:43-07:00
-@@ Title=Just because you don’t see it doesn’t mean it isn’t there and doing harm
-@@ Link=https://daringfireball.net/2024/11/regarding_and_well_against_substack
-@@ LinkText=Regarding – and, Well, Against – Substack
+---
+layout: post
+title: "Just because you don’t see it doesn’t mean it isn’t there and doing harm"
+date: 2024-11-20T22:24:43-07:00
+permalink: "/2024/11/20/just-because-you-dont-see-it-doesnt-mean-it-isnt-there-and-doing-harm/"
+link: "https://daringfireball.net/2024/11/regarding_and_well_against_substack"
+link_text: "Regarding – and, Well, Against – Substack"
+---
 
 John Gruber covers Anil Dash’s [Don't call it a Substack](https://www.anildash.com//2024/11/19/dont-call-it-a-substack), and starts echoing a very important point for all writers, big or small: you should own your content and brand it with your own brand, not the brand of a multimillion corporation. 
 
