@@ -1,0 +1,16 @@
+---
+layout: default
+title: Home
+---
+{% for post in paginator.posts %}
+    {% include post.html post=post %}
+    <hr class="daybreak">
+{% endfor %}
+<div class="paginationFooter">
+    {% if paginator.previous_page %}
+        <a href="{{ paginator.previous_page_path }}" class="previousPage">&laquo; Newer</a>
+    {% endif %}
+    {% if paginator.next_page %}
+        <a href="{{ paginator.next_page_path }}" class="nextPage">&raquo; Older</a>
+    {% endif %}
+</div>

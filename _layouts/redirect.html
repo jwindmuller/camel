@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="refresh" content="0; url={{ page.redirect_to | escape }}">
+        <link rel="canonical" href="{{ page.redirect_to | escape }}">
+        <title>Page moved</title>
+        <script>window.location.replace({{ page.redirect_to | jsonify }});</script>
+    </head>
+    <body>
+        <p>This page has moved. <a href="{{ page.redirect_to | escape }}">Continue to the new location.</a></p>
+    </body>
+</html>

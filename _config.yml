@@ -1,0 +1,25 @@
+title: Joaquín Windmüller
+description: Personal thoughts on technology, software development, culture, etc.
+url: https://joaquin.windmuller.ca
+timezone: America/Edmonton
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+paginate: 10
+paginate_path: /page/:num/
+plugins:
+  - jekyll-paginate
+  - jekyll-feed
+exclude:
+  - .env
+  - .env.example
+  - .github
+  - _site
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - design
+  - node_modules
+  - posts
+  - styles
+  - typings

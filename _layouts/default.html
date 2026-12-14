@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="https://use.typekit.net/adi6knb.css">
+        <title>{{ site.title }}{% unless page.title == "Home" %} &mdash; {{ page.title }}{% endunless %}</title>
+        <link rel="icon" href="/favicon.ico">
+        <link rel="stylesheet" href="/css/style.css">
+        <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/rss.xml">
+        <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+        <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+        <meta property="og:site_name" content="{{ site.title | escape }}">
+        <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+        <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+        {% if page.image %}<meta property="og:image" content="{{ page.image | escape }}">{% endif %}
+        <meta name="google-site-verification" content="XP5LNFl8dyQ8hmR6CcUuLd4e02BRXdj3dlnitNixkqs">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script defer src="/js/jw.js"></script>
+    </head>
+    <body>
+    <div class="container">
+        <div class="col-md-3">
+            <header class="Header--container" id="top">
+                <div class="sidebar">
+                    <h1>
+                        <a href="/">
+                            <img src="/img/logo.png" class="logo" alt="Joaquín Windmüller">
+                        </a>
+                    </h1>
+                    <div class="Header--social">
+                        <a href="http://mastodon.social/@joaquin_win" class="social right" rel="me">
+                            <img src="/img/icon-mastodon.png" alt="Mastodon">
+                        </a>
+                        <a href="http://www.flickr.com/photos/joaquin_win" class="social right">
+                            <img src="/img/icon-flickr.png" alt="Flickr">
+                        </a>
+                        <a href="http://www.instagram.com/joaquin_win" class="social right">
+                            <img src="/img/icon-instagram.png" alt="Instagram">
+                        </a>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="Header--menu">
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/rss.xml">Feed</a></li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
+        <section class="col-md-8 col-md-offset-1 Content--main">
+            {{ content }}
+        </section>
+    </div>
+    <footer id="end" class="container">
+        <p>Copyright &copy; 2015 - 2024 Joaquin Windmüller</p>
+    </footer>
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/8.5/styles/monokai_sublime.min.css">
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/8.5/highlight.min.js"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    </body>
+</html>

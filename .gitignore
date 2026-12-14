@@ -10,6 +10,13 @@ pids
 # Dependencies
 node_modules
 
+# Jekyll
+_site
+/archives
+.jekyll-cache
+.jekyll-metadata
+.bundle
+
 # env variables
 .env
 

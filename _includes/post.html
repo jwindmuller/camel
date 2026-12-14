@@ -1,0 +1,24 @@
+{% assign post = include.post %}
+<article class="Post--container{% if post.link %} Post--container-link{% endif %}">
+    <header class="Post--header">
+        <h1 class="Post--header-title">
+            <a class="Post--header-title-link" href="{{ post.url }}">{{ post.title }}</a>
+        </h1>
+        <p class="Post--date">
+            {{ post.date | date: "%A<br />%-d<br />%B<br />%Y" }}
+        </p>
+        {% if post.link %}
+            <p class="Post--link">
+                <a href="{{ post.link }}">
+                    {{ post.link_text | default: post.link }}
+                </a>
+            </p>
+        {% endif %}
+    </header>
+    <div class="Post--body">
+        {{ post.content }}
+    </div>
+    {% if post.link %}
+        <p><a href="{{ site.url }}{{ post.url }}">Read on {{ site.url }}</a></p>
+    {% endif %}
+</article>

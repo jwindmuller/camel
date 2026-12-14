@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+<ul>
+    {% for post in site.posts %}
+        {% assign post_path = post.url | split: "/" %}
+        {% assign post_year = post_path[1] %}
+        {% assign post_month = post_path[2] %}
+        {% assign post_day = post_path[3] %}
+        {% assign matches_archive = true %}
+        {% if post_year != page.archive_year %}
+            {% assign matches_archive = false %}
+        {% endif %}
+        {% if page.archive_month and post_month != page.archive_month %}
+            {% assign matches_archive = false %}
+        {% endif %}
+        {% if page.archive_day and post_day != page.archive_day %}
+            {% assign matches_archive = false %}
+        {% endif %}
+        {% if matches_archive %}
+            <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+        {% endif %}
+    {% endfor %}
+</ul>
