@@ -5,7 +5,7 @@
             <a class="Post--header-title-link" href="{{ post.url }}">{{ post.title }}</a>
         </h1>
         <p class="Post--date">
-            {{ post.date | date: "%A<br />%-d<br />%B<br />%Y" }}
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%A, %-d %B %Y" }}</time>
         </p>
         {% if post.link %}
             <p class="Post--link">

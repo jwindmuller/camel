@@ -33,6 +33,7 @@ progress,
 video {
   display: inline-block;
   vertical-align: baseline;
+  margin-bottom: 10px;
 }
 audio:not([controls]) {
   display: none;
@@ -7342,6 +7343,12 @@ hr.daybreak:after {
   -webkit-box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
   -moz-box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+.Post--container video {
+  display: block;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
 }
 .Post--container a {
   text-decoration: underline;
