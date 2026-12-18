@@ -9,6 +9,12 @@ paginate_path: /page/:num/
 plugins:
   - jekyll-paginate
   - jekyll-feed
+jekyll_compose:
+  default_front_matter:
+    drafts:
+      layout: post
+    posts:
+      layout: post
 exclude:
   - .env
   - .env.example

@@ -27,3 +27,22 @@ Articles live in `_posts/`; existing URLs are recorded in each post's
 `permalink` front matter. Add new posts there using Jekyll's
 `YYYY-MM-DD-title.md` naming convention, then regenerate the archive pages
 with `python3 scripts/generate-archives.py`.
+
+## Writing posts
+
+Use Jekyll Compose to create a draft or a published post:
+
+```sh
+bundle exec jekyll draft "My new post"
+bundle exec jekyll post "My new post"
+```
+
+Preview drafts with `bundle exec jekyll serve --drafts`. To publish a draft:
+
+```sh
+bundle exec jekyll publish _drafts/my-new-post.md
+python3 scripts/generate-archives.py
+```
+
+Drafts aren't included in the published site, but committed drafts are visible
+to anyone with access to the repository.
